@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hey, I'm Ikshita! 👋
 
-<!--
-**Ikshita5/Ikshita5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE-AI Undergraduate | Aspiring Developer
 
-Here are some ideas to get you started:
+Exploring technology, experimenting with ideas, and building projects along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science & Artificial Intelligence undergraduate
+- 🐍 Python Programming
+- 🚀 Building projects and participating in hackathons
+- 🧠 Interested in AI, emerging technologies and innovation
+- 📚 Currently learning Data Structures & Algorithms
+
+
+---
+
+### 💻 Tech & Tools
+
+**Programming:** Python
+
+**Worked with:** JavaScript, HTML, CSS
+
+**Tools & Frameworks:** Git, GitHub, Streamlit
+
+---
+
+### 🚀 Featured Projects
+
+- **PatchUp** - A web-based hackathon project built with JavaScript and modern web technologies.
+- **AarogyaSakhi** - A women's healthcare companion built using Python and Streamlit.
+
+---
+
+### 📫 Connect
+
+[GitHub](https://github.com/Ikshita5)
+
